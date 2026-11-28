@@ -1,0 +1,33 @@
+# Site settings
+title:              Srishti Rani Marandi | E-Portfolio
+email:              seemasoren99@gmail.com
+description:        "A creative and artistic e-portfolio showcasing new explorations, visual projects, and passionate work."
+url:                "http://localhost:4000"
+baseurl:            ""
+
+# Profile & Skills settings (Custom variables you can reference in your HTML templates)
+author:
+  name:             Srishti Rani Marandi
+  tagline:          "Creative • Artistic • Enthusiastic Explorer"
+  skills:
+    - Creative Thinking
+    - Artistic Expression & Design
+    - Enthusiastic Collaboration
+    - Exploring & Trying New Things
+
+# File structure settings
+image_path:         /public/images
+
+# Build settings
+markdown:           kramdown
+permalink:          pretty
+
+# Collection definitions and settings
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path/
+  artworks:
+    output: true
+    permalink: /artworks/:path/
+    
