@@ -18,5 +18,5 @@ Over the years, I have actively represented my school at prestigious national in
 | Event / Fest | Category | Achievement |
 | :--- | :--- | :--- |
 | **Vidya Devi Jindal School (VDJS) Art Fest(2026)** | Odissi Dance | 🥈 **2nd Position** |
-| **Scindia Kanya Vidyalaya (SKV) Cultural Fest(2026)** | Classical Dance | 🥉 **3rd Position** |
+| **Scindia Kanya Vidyalaya (SKV) Cultural Fest(2026)** | contemporary Dance | 🥉 **3rd Position** |
 | **Assam Valley School (AVS) Art Fest(2025)** | Fine Arts & Cultural | 🎖️ **Participant & Performer** |
